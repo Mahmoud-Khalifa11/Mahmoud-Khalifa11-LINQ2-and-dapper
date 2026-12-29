@@ -1,0 +1,1 @@
+B01 note: my local LmsTrainingLab has no student numbers matching student-updates.xlsx (mine start with S-, S3 and NB; the file uses S2014-0001 style). So every row is rejected as unknown and 0 rows are updated. D10 shows 0 on the first run because CS999 was already retired by an earlier run.
